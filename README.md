@@ -1,31 +1,14 @@
 # 👋 Hi, I'm Peter Okiokpa  
 
-### **AI & Robotics Innovator | Advocate for STEM Education Across Africa**  
+A Technical Content Writer, Developer Advocate, Educator and Electronics/Robotics Engineer.
 
-Welcome to my GitHub! I'm Peter, a passionate AI and Robotics engineer committed to leveraging technology to solve real-world problems and empowering others through education and innovation.  
+I’m passionate about making AI and Robotics innovations and education accessible, globally. I simplify complex ideas, create contents, communities, and systems that help developers, innovators, and learners build the future.
 
-Here’s a bit about what I do:  
+I also highlight the latest products, tools, and breakthroughs from robotics and AI companies, making sure people understand where the industry is heading and how to be part of it.
 
-- **🌟 AI Engineering**  
-   I develop AI-driven solutions to tackle complex challenges in natural language processing, generative AI, and computer vision. I'm particularly focused on creating AI agents, chatbots, and smart IoT systems that improve business processes and enhance everyday life.  
+In short, I bridge education, innovation, and strategy, helping people and organizations move from curiosity to adoption, from learning to building, and from ideas to sustainable impact.
 
-- **🤖 Robotics & Smart IoT**  
-   As an advocate for robotics engineering, I build and contribute to projects that blend robotics and AI, from smart devices to autonomous systems, with a vision to drive technological growth across Africa.  
-
-- **📚 STEM Education**  
-   I’m the founder of **Roemai**, where I advocate for robotics and AI engineering education across Africa, and co-manage **Softmatic Academy**, where I mentor and train young tech enthusiasts in coding, robotics, and AI. My mission is to create a generation of skilled innovators.  
-
-- **📢 Advocacy & Community Building**  
-   Through my ventures and platforms, I’m focused on advancing robotics and AI infrastructure and fostering STEM communities. I also share insights on my blog, **AI Bot Hub**, where I discuss the latest advancements in AI and robotics.  
-
----
-
-### **💡 My Focus for 2025**
-- Building scalable AI agent platforms and generative AI applications through **OnGridAI**.  
-- Driving STEM advocacy and robotics education through **Roemai** and **Softmatic Academy**.  
-- Sharing knowledge and updates on AI and robotics through **AI Bot Hub**.  
-
----
+My mission is simple: to make Robotics, Embedded Systems, and Artificial Intelligence education and innovation accessible to all, through writing, advocacy, teaching, engineering and community-building.
 
 ### **🔧 Technologies I Work With**  
 - **Programming Languages:** Python, C++  
